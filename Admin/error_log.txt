@@ -1,0 +1,24 @@
+[27-Nov-2025 03:42:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'comments' in 'SELECT' in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php:74
+Stack trace:
+#0 /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php(74): mysqli->prepare()
+#1 /home/u187382906/domains/letpro.university/public_html/Admin/Admin_Materials.php(15): require_once('/home/u18738290...')
+#2 {main}
+  thrown in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php on line 74
+[27-Nov-2025 03:43:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'comments' in 'SELECT' in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php:74
+Stack trace:
+#0 /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php(74): mysqli->prepare()
+#1 /home/u187382906/domains/letpro.university/public_html/Admin/Admin_Materials.php(15): require_once('/home/u18738290...')
+#2 {main}
+  thrown in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php on line 74
+[27-Nov-2025 03:43:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'comments' in 'SELECT' in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php:74
+Stack trace:
+#0 /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php(74): mysqli->prepare()
+#1 /home/u187382906/domains/letpro.university/public_html/Admin/Admin_Materials.php(15): require_once('/home/u18738290...')
+#2 {main}
+  thrown in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php on line 74
+[27-Nov-2025 03:43:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'comments' in 'SELECT' in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php:74
+Stack trace:
+#0 /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php(74): mysqli->prepare()
+#1 /home/u187382906/domains/letpro.university/public_html/Admin/Admin_Materials.php(15): require_once('/home/u18738290...')
+#2 {main}
+  thrown in /home/u187382906/domains/letpro.university/public_html/Admin/materials_backend/faculty_fetch.php on line 74

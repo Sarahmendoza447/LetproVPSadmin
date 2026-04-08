@@ -1,0 +1,77 @@
+[2026-04-07 08:56:24] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 08:56:24] [1.53ms] Raw input received, length: 78
+[2026-04-07 08:56:24] [2.37ms] Session started, configuring error reporting
+[2026-04-07 08:56:24] [2.91ms] Preview request for target=database
+[2026-04-07 08:56:32] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 08:56:32] [0.56ms] Raw input received, length: 91
+[2026-04-07 08:56:32] [0.89ms] CURL proxy attempt starting to: http://localhost:3000/Admin/backup/create_backup_v2.php
+[2026-04-07 08:56:32] [1.23ms] CURL options set, executing request...
+[2026-04-07 09:01:32] [300010.4ms] CURL request completed in 300009.19ms
+[2026-04-07 09:01:32] [300015.62ms] CURL errno=28, httpCode=0, response_length=0
+[2026-04-07 09:01:32] [300016.22ms] CURL ERROR: errno=28, error=Operation timed out after 300008 milliseconds with 0 bytes received, httpCode=0
+[2026-04-07 09:01:32] [300017ms] CURL failed or returned error, falling back to legacy implementation
+[2026-04-07 09:01:32] [300017.78ms] Session started, configuring error reporting
+[2026-04-07 09:01:32] [300018.43ms] Creation flow started, checking admin password
+[2026-04-07 09:01:32] [300068.88ms] ERROR: Admin password verification failed
+[2026-04-07 09:04:44] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 09:04:44] [0.53ms] Raw input received, length: 78
+[2026-04-07 09:04:44] [1.03ms] Session started, configuring error reporting
+[2026-04-07 09:04:44] [1.94ms] Preview request for target=database
+[2026-04-07 09:04:51] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 09:04:51] [0.39ms] Raw input received, length: 91
+[2026-04-07 09:04:51] [0.97ms] Session started, configuring error reporting
+[2026-04-07 09:04:51] [1.3ms] Creation flow started, checking admin password
+[2026-04-07 09:04:51] [70.67ms] Admin password verified, proceeding with backup target=database
+[2026-04-07 09:04:51] [71.73ms] Database backup: connecting to database...
+[2026-04-07 09:04:51] [72.37ms] Database connected successfully
+[2026-04-07 09:04:51] [75.03ms] Starting FULL database backup...
+[2026-04-07 09:04:51] [75.82ms] dump_full_db: starting
+[2026-04-07 09:04:51] [82.06ms] dump_full_db: table=account, rows=2, time=4.24ms
+[2026-04-07 09:04:51] [86.8ms] dump_full_db: table=admin, rows=1, time=3.09ms
+[2026-04-07 09:04:51] [95.05ms] dump_full_db: table=change_log, rows=17, time=4.28ms
+[2026-04-07 09:04:51] [101.55ms] dump_full_db: table=course, rows=3, time=1.71ms
+[2026-04-07 09:04:51] [115ms] dump_full_db: table=faq, rows=2, time=2.89ms
+[2026-04-07 09:04:51] [130.21ms] dump_full_db: table=privacy_policy, rows=13, time=7.32ms
+[2026-04-07 09:04:51] [134.29ms] dump_full_db: table=program, rows=2, time=3.21ms
+[2026-04-07 09:04:51] [144.63ms] dump_full_db: table=specialization, rows=5, time=3.86ms
+[2026-04-07 09:04:51] [148.19ms] dump_full_db: table=student, rows=1, time=3.08ms
+[2026-04-07 09:04:51] [153.32ms] dump_full_db: table=system_settings, rows=15, time=4.5ms
+[2026-04-07 09:04:51] [163.02ms] dump_full_db: table=terms_and_agreements, rows=13, time=8.56ms
+[2026-04-07 09:04:51] [172ms] dump_full_db: table=user_course, rows=7, time=4.65ms
+[2026-04-07 09:04:51] [173.01ms] dump_full_db: completed 31 tables
+[2026-04-07 09:04:51] [173.46ms] Full DB backup completed in 97.53ms, file_size=41295
+[2026-04-07 09:04:51] [173.85ms] Database backup preparation complete, returning to client (performed=full)
+[2026-04-07 09:04:57] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 09:04:57] [0.43ms] Raw input received, length: 86
+[2026-04-07 09:04:57] [0.8ms] Session started, configuring error reporting
+[2026-04-07 09:05:42] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 09:05:42] [0.82ms] Raw input received, length: 78
+[2026-04-07 09:05:42] [1.58ms] Session started, configuring error reporting
+[2026-04-07 09:05:42] [1.97ms] Preview request for target=database
+[2026-04-07 09:05:46] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 09:05:46] [0.45ms] Raw input received, length: 91
+[2026-04-07 09:05:46] [0.84ms] Session started, configuring error reporting
+[2026-04-07 09:05:46] [1.23ms] Creation flow started, checking admin password
+[2026-04-07 09:05:46] [74.54ms] Admin password verified, proceeding with backup target=database
+[2026-04-07 09:05:46] [75.41ms] Database backup: connecting to database...
+[2026-04-07 09:05:46] [76.36ms] Database connected successfully
+[2026-04-07 09:05:46] [78.09ms] Starting FULL database backup...
+[2026-04-07 09:05:46] [78.56ms] dump_full_db: starting
+[2026-04-07 09:05:46] [83.57ms] dump_full_db: table=account, rows=2, time=3.34ms
+[2026-04-07 09:05:46] [87.39ms] dump_full_db: table=admin, rows=1, time=3.06ms
+[2026-04-07 09:05:46] [101.45ms] dump_full_db: table=change_log, rows=17, time=4.27ms
+[2026-04-07 09:05:46] [105.78ms] dump_full_db: table=course, rows=3, time=1.4ms
+[2026-04-07 09:05:46] [118.02ms] dump_full_db: table=faq, rows=2, time=2.72ms
+[2026-04-07 09:05:46] [131.91ms] dump_full_db: table=privacy_policy, rows=13, time=7.13ms
+[2026-04-07 09:05:46] [135.7ms] dump_full_db: table=program, rows=2, time=2.74ms
+[2026-04-07 09:05:46] [144.74ms] dump_full_db: table=specialization, rows=5, time=2.71ms
+[2026-04-07 09:05:46] [147.09ms] dump_full_db: table=student, rows=1, time=1.8ms
+[2026-04-07 09:05:46] [153.88ms] dump_full_db: table=system_settings, rows=15, time=6.2ms
+[2026-04-07 09:05:46] [158.97ms] dump_full_db: table=terms_and_agreements, rows=13, time=4.33ms
+[2026-04-07 09:05:46] [170.43ms] dump_full_db: table=user_course, rows=7, time=5.48ms
+[2026-04-07 09:05:46] [171.54ms] dump_full_db: completed 31 tables
+[2026-04-07 09:05:46] [172.26ms] Full DB backup completed in 93.57ms, file_size=41295
+[2026-04-07 09:05:46] [173.11ms] Database backup preparation complete, returning to client (performed=full)
+[2026-04-07 09:05:54] [0ms] === BACKUP REQUEST STARTED ===
+[2026-04-07 09:05:54] [1.07ms] Raw input received, length: 86
+[2026-04-07 09:05:54] [2.06ms] Session started, configuring error reporting

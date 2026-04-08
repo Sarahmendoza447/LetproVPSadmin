@@ -1,0 +1,25 @@
+INSTRUCTIONS: Replace lines 342-353 in Faculty_EuploadExam.php with this code:
+
+                                        <input type="file" accept="image/*" name="questions[<?php echo $qIdx; ?>][c_img]" class="form-control form-control-sm mt-1" style="max-width:200px;">
+                                        <?php
+                                        if (!empty($q['c2'])) {
+                                            echo '<div class="mt-1 position-relative d-inline-block">';
+                                            echo '<img src="get_image.php?type=c&questionid=' . $q['questionid'] . '" alt="Option C Image" style="max-width:200px; max-height:120px; border:1px solid #ccc; border-radius:4px;">';
+                                            echo '<button type="button" class="btn btn-danger btn-sm delete-image-btn" data-question-idx="' . $qIdx . '" data-image-type="c2" style="position:absolute; top:5px; right:5px;"><i class="bi bi-trash"></i></button>';
+                                            echo '<input type="hidden" name="questions[' . $qIdx . '][delete_c2]" value="0" class="delete-flag">';
+                                            echo '</div>';
+                                        } elseif (!empty($q['c2_path'])) {
+                                            echo '<div class="mt-1 position-relative d-inline-block">';
+                                            echo '<img src="' . htmlspecialchars($q['c2_path']) . '" alt="Option C Image" style="max-width:200px; max-height:120px; border:1px solid #ccc; border-radius:4px;">';
+                                            echo '<button type="button" class="btn btn-danger btn-sm delete-image-btn" data-question-idx="' . $qIdx . '" data-image-type="c2" style="position:absolute; top:5px; right:5px;"><i class="bi bi-trash"></i></button>';
+                                            echo '<input type="hidden" name="questions[' . $qIdx . '][delete_c2]" value="0" class="delete-flag">';
+                                            echo '</div>';
+                                        }
+                                        ?>
+
+KEY CHANGES:
+1. Line 345: Changed '<div class="mt-1">' to '<div class="mt-1 position-relative d-inline-block">'
+2. Line 346: Fixed typo - changed 'src=get_image.php' to 'src="get_image.php' (added missing quote)
+3. Added delete button after line 346
+4. Added hidden input for delete flag
+5. Same changes for c2_path section (lines 348-351)

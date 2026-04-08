@@ -1,0 +1,10 @@
+﻿                                        if (!empty($q['c2'])) {
+                                            echo '<div class="mt-1">';
+                                            echo '<img src=get_image.php?type=c&questionid=' . $q['questionid'] . '" alt="Option C Image" style="max-width:200px; max-height:120px; border:1px solid #ccc; border-radius:4px;">';
+                                            echo '</div>';
+                                        } elseif (!empty($q['c2_path'])) {
+                                            echo '<div class="mt-1">';
+                                            echo '<img src="' . htmlspecialchars($q['c2_path']) . '" alt="Option C Image" style="max-width:200px; max-height:120px; border:1px solid #ccc; border-radius:4px;">';
+                                            echo '</div>';
+                                        }
+                                        ?>

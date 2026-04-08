@@ -1,0 +1,388 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Sidebar Styles */
+        .sidebar {
+            background: transparent;
+            color: #fff;
+            min-height: 100vh;
+            width: 250px;
+            padding: 0;
+            position: fixed;
+            left: 0;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .sidebar-upper {
+            background: #fff;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-bottom: 0;
+            border-bottom-left-radius: 0;
+            border-bottom-right-radius: 0;
+            box-shadow: none;
+        }
+
+        .sidebar-lower {
+            background: var(--primary-color, #03324a);
+            width: 100%;
+            flex: 1 1 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-top-left-radius: 0;
+            border-top-right-radius: 0;
+            min-height: 0;
+            position: relative;
+            padding-top: 20px;
+            padding-bottom: max(16px, env(safe-area-inset-bottom));
+        }
+
+        .logo {
+            margin-top: 24px;
+            margin-bottom: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .logo img {
+            width: 150px;
+            margin-bottom: 0.2rem;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            padding: 0 32px;
+            margin-bottom: 8px;
+            margin-top: 0;
+        }
+
+        .profile-pic {
+            min-width: 35px;          /* Add fixed minimum width */
+            width: 35px;              /* Increase width */
+            height: 35px;             /* Increase height to match width */
+            border-radius: 50%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            border: none;
+        }
+
+        .profile-pic i {
+            font-size: 18px;          /* Adjust icon size */
+            color: var(--primary-color, #03324a);
+        }
+
+        .profile-name {
+            text-align: left;        /* Align text to left */
+            width: 100%;            /* Full width */
+            font-size: 1.08rem;
+            color: #fff;
+            font-weight: normal;     /* Changed from 600 to normal */
+            letter-spacing: 0.2px;
+            flex: 1 1 auto;
+            margin: 0;
+            padding: 0;
+            display: block;
+        }
+
+        .nav-divider {
+            width: 80%;             /* Reduced from 85% */
+            height: 1px;
+            background: #e5e5e5;
+            margin: 4px auto;      /* Reduced from 18px */
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        .nav {
+            width: 100%;
+            flex: 1 1 auto;
+            margin-top: 12px;
+            overflow-y: auto;
+        }
+
+        .nav-link {
+            color: #fff;
+            font-size: 1rem;
+            padding: 10px 24px;
+            border-radius: 30px;
+            margin: 0 0 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s, color 0.2s;
+            width: 85%;
+            margin-left: auto;
+            margin-right: auto;
+            text-decoration: none !important;
+            flex-shrink: 0;
+        }
+
+        .nav-link.active, 
+        .nav-link:hover {
+            background: var(--secondary-color, #7c929f);
+            color: #fff;
+            /* Remove font-weight: 600; */
+            border-radius: 30px;
+        }
+
+        .nav-link .bi {
+            font-size: 1rem;
+        }
+
+        .logout {
+            width: 100%;
+            padding: 16px 28px;
+            border-top: none;
+            color: #fff;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            margin-bottom: 8px;
+            justify-content: center;
+            text-align: center;
+            text-decoration: none;
+            flex-shrink: 0;
+            margin-top: auto;
+        }
+
+        .logout:hover {
+            color: var(--accent-color, #b36a2e);
+        }
+
+        /* Main Content Styles */
+        .main-content {
+            margin-left: 250px;
+            margin-top: 10px;
+            padding: 20px 0 0 0; /* Removed horizontal padding */
+            background: #fff;
+            height: 100vh;
+            overflow: auto;
+        }
+
+        
+        
+        .materials-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            background: #fff;
+        }
+
+        .materials-title-card {
+            background: #fff;
+            border: 5px solid #03324a;
+            border-radius: 10px;
+            padding: 15px 450px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .materials-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--primary-color);
+            letter-spacing: 0.5px;
+            text-align: center;
+            margin: 0;
+        }
+
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* Changed to 4 columns */
+            gap: 20px;
+            padding: 0 20px; /* Removed top/bottom padding */
+        }
+
+        .material-card {
+            background: #fff;
+            border: 1px solid #e5e5e5;
+            border-radius: 8px;
+            padding: 20px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .material-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+
+        .material-title {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .material-description {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .material-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .material-dots {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            cursor: pointer;
+            color: #666;
+        }
+
+        .material-dots:hover {
+            color: var(--primary-color);
+        }
+
+        /* Course card styles */
+        .course-container {
+            padding: 20px;
+        }
+        
+        .course-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 24px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-color: #c0c0c0;
+        }
+        
+        .course-name {
+            font-size: 1.5rem;
+            color: #03324a;
+            margin-bottom: 8px;
+            font-weight: 500;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .specialization-name {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+        
+        .program-name {
+            display: inline-block;
+            background: #f0f8ff;
+            color: #03324a;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        .no-courses {
+            text-align: center;
+            padding: 50px 0;
+            color: #666;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 1200px) {
+            .main-content {
+                padding: 32px 10px 0 10px;
+            }
+            .materials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .sidebar {
+                width: 70px;
+                min-width: 70px;
+                padding: 0;
+            }
+
+            .sidebar-upper, 
+            .sidebar-lower {
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .sidebar .profile-section,
+            .sidebar .divider {
+                display: none;
+            }
+
+            .sidebar .logo img,
+            .sidebar .nav-section-title,
+            .sidebar .logout span {
+                display: none;
+            }
+
+            .sidebar .nav-link {
+                justify-content: center;
+                padding: 18px 0;
+                border-radius: 30px;
+                font-size: 1.3rem;
+            }
+
+            .main-content {
+                margin-left: 70px;
+                padding: 24px 4px 0 4px;
+            }
+            .materials-header {
+                width: 90%;
+                padding: 15px;
+            }
+            .materials-title {
+                padding: 0 20px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .sidebar {
+                display: none;
+            }
+            .main-content {
+                margin-left: 0;
+                padding: 10px 2px 0 2px;
+            }
+            .materials-actions {
+                width: 100%;
+                justify-content: space-between;
+            }
+            .action-button {
+                flex: 1;
+                justify-content: center;
+            }
+        }

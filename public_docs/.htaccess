@@ -1,0 +1,21 @@
+# Allow direct access to document files with correct MIME types
+
+<IfModule mod_mime.c>
+  AddType application/vnd.openxmlformats-officedocument.wordprocessingml.document .docx
+  AddType application/msword .doc
+  AddType application/vnd.openxmlformats-officedocument.spreadsheetml.sheet .xlsx
+  AddType application/vnd.ms-excel .xls
+  AddType application/vnd.openxmlformats-officedocument.presentationml.presentation .pptx
+  AddType application/vnd.ms-powerpoint .ppt
+  AddType application/pdf .pdf
+</IfModule>
+
+# Disable PHP execution in this directory for security
+<FilesMatch "\.ph(p[345]?|t|tml)$">
+  deny from all
+</FilesMatch>
+
+# Limit access to our document extensions only
+<FilesMatch "^[a-f0-9]{32}_\d+\.(docx?|xlsx?|pptx?|pdf)$">
+  allow from all
+</FilesMatch>

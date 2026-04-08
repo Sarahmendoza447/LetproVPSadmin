@@ -1,0 +1,205 @@
+Array
+(
+    [POST] => Array
+        (
+            [question_count] => 3
+            [usercourseid] => 1
+            [question_0] => What test is used to find out if the differences between two or more means are significant?
+            [choice_0_A] => Z-test
+            [choice_0_B] => F-test
+            [choice_0_C] => t-test
+            [choice_0_D] => Chi- square
+            [points_0] => 1
+            [explanation_0] => Why C is correct: The t-test is used to determine if there is a significant difference between the means of two groups. It is appropriate when comparing the means of two groups, especially when the sample sizes are small and the population standard deviations are unknown.
+
+Why the others aren't the best answer:
+A. Z-test – This is used when the sample size is large (typically n > 30) and the population variance is known.
+B. F-test – This is used for comparing variances, not means, and is often used in ANOVA.
+D. Chi-square – This is used for categorical data to assess how likely it is that an observed distribution is due to chance.
+            [topic_0] => 8
+            [correct_0] => c
+            [question_1] => When comparing the means of the two groups where one group has 9 students and the other group has 8 students, the computed t-value is 2.93. Which of the following decision is correct?
+            [choice_1_A] => The means are significantly different at 0.01 level.
+            [choice_1_B] => The means are significantly different at 0.05 level.
+            [choice_1_C] => The means are significantly different at 0.05 level but not at 0.01 level
+            [choice_1_D] => Both A and B
+            [points_1] => 1
+            [explanation_1] => Why A is correct: The t-value of 2.93 with degrees of freedom (df) of 15 (9+8-2) is significant at the 0.01 level, indicating that the means are significantly different at this level of significance.
+
+Why the others aren't the best answer:
+B. The means are significantly different at 0.05 level – While true, option A is more comprehensive as it includes the 0.01 level.
+C. The means are significantly different at 0.05 level but not at 0.01 level – This is incorrect because the t-value is significant at the 0.01 level.
+D. Both A and B – While both statements are true, option A is more precise and directly answers the question.
+            [topic_1] => 8
+            [correct_1] => a
+            [question_2] => Which is concerned with the degree of correlation between the ranking given by two judges?
+            [choice_2_A] => Pearson r
+            [choice_2_B] => Spearman Rho
+            [choice_2_C] => t-test
+            [choice_2_D] => F-test
+            [points_2] => 1
+            [explanation_2] => Why B is correct: Spearman Rho is a non-parametric measure of rank correlation, which assesses how well the relationship between two variables can be described by a monotonic function. It is specifically used for ranked data.
+
+Why the others aren't the best answer:
+A. Pearson r – This measures linear correlation between two continuous variables, not ranked data.
+C. t-test – This is used for comparing means, not for correlation between rankings.
+D. F-test – This is used for comparing variances or in ANOVA, not for assessing correlation between rankings.
+            [topic_2] => 4
+            [correct_2] => b
+        )
+
+    [FILES] => Array
+        (
+            [question_img_0] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_0_A] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_0_B] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_0_C] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_0_D] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [question_img_1] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_1_A] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_1_B] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_1_C] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_1_D] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [question_img_2] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_2_A] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_2_B] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_2_C] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+            [choice_img_2_D] => Array
+                (
+                    [name] => 
+                    [full_path] => 
+                    [type] => 
+                    [tmp_name] => 
+                    [error] => 4
+                    [size] => 0
+                )
+
+        )
+
+)

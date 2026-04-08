@@ -1,0 +1,444 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .sidebar {
+            background: transparent;
+            color: #fff;
+            min-height: 100vh;
+            width: 250px;
+            padding: 0;
+            position: fixed;
+            left: 0;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .sidebar-upper {
+            background: #fff;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-bottom: 0;
+            border-bottom-left-radius: 0;
+            border-bottom-right-radius: 0;
+            box-shadow: none;
+        }
+
+        .sidebar-lower {
+            background: #03324a;
+            width: 100%;
+            flex: 1 1 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-top-left-radius: 0;
+            border-top-right-radius: 0;
+            min-height: 0;
+            position: relative;
+            padding-top: 20px;
+            padding-bottom: max(16px, env(safe-area-inset-bottom));
+        }
+
+        .logo {
+            margin-top: 24px;
+            margin-bottom: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .logo img {
+            width: 150px;
+            margin-bottom: 0.2rem;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            padding: 0 28px;
+            margin-bottom: 6px;
+            margin-top: 0;
+            flex-shrink: 0;
+        }
+
+        .profile-pic {
+            min-width: 35px;         
+            width: 35px;             
+            height: 35px;            
+            border-radius: 50%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            border: none;
+        }
+
+        .profile-pic i {
+            font-size: 18px;         
+            color: #03324a;
+        }
+
+        .profile-name {
+            text-align: left;        
+            width: 100%;           
+            font-size: 1.08rem;
+            color: #fff;
+            font-weight: normal;    
+            letter-spacing: 0.2px;
+            flex: 1 1 auto;
+            margin: 0;
+            padding: 0;
+            display: block;
+        }
+
+        .nav-divider {
+            width: 80%;            
+            height: 1px;
+            background: #e5e5e5;
+            margin: 4px auto;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        .nav {
+            width: 100%;
+            flex: 1 1 auto;
+            margin-top: 12px;
+            overflow-y: auto;
+        }
+
+        .nav-link {
+            color: #fff;
+            font-size: 1rem;
+            padding: 10px 24px;
+            border-radius: 30px;
+            margin: 0 0 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s, color 0.2s;
+            width: 85%;
+            margin-left: auto;
+            margin-right: auto;
+            text-decoration: none !important;
+            flex-shrink: 0;
+        }
+
+        .nav-link.active, 
+        .nav-link:hover {
+            background: #024d73;
+            color: #fff;
+            border-radius: 30px;
+        }
+
+        .nav-link .bi {
+            font-size: 1rem;
+        }
+
+        .logout {
+            width: 100%;
+            padding: 16px 28px;
+            border-top: none;
+            color: #fff;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            margin-bottom: 8px;
+            justify-content: center;
+            text-align: center;
+            text-decoration: none;
+            flex-shrink: 0;
+            margin-top: auto;
+        }
+
+        .logout:hover {
+            color: #024d73;
+        }
+
+        .main-content {
+            margin-left: 250px;
+            margin-top: 10px;
+            padding: 20px 60px 0 60px;
+            background: #fff;
+            min-height: 100vh;
+        }
+
+        .question-bank-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            background: #fff;
+        }
+
+        .question-bank-title-card {
+            background: #fff;
+            border: 5px solid #03324a;
+            border-radius: 10px;
+            padding: 15px 450px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            text-align: center; 
+            width: auto; 
+            display: inline-block; 
+        }
+
+        .question-bank-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--primary-color);
+            letter-spacing: 0.5px;
+            text-align: center;
+            margin: 0;
+        }
+
+        @media (max-width: 1200px) {
+            .question-bank-title-card {
+                padding: 15px 200px; 
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .question-bank-title-card {
+                padding: 15px 100px; 
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .question-bank-title-card {
+                padding: 15px 50px; 
+            }
+        }
+
+        .questions-container {
+            display: flex;
+            flex-direction: row;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .questions-list {
+            flex: 1; 
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 20px;
+        }
+
+        .question-actions-section {
+            display: none; 
+        }
+
+        .ocr-section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 20px;
+            height: fit-content;
+        }
+
+        .question-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            transition: all 0.2s;
+        }
+
+        .question-card:hover {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            align-items: flex-start;
+        }
+
+        .question-meta {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 5px;
+        }
+
+        .question-meta .badge {
+            font-weight: normal;
+            font-size: 0.8rem;
+            padding: 4px 8px;
+        }
+
+        .question-text {
+            font-weight: 500;
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .question-options {
+            padding-left: 15px;
+        }
+
+        .option {
+            margin-bottom: 5px;
+            display: flex;
+        }
+
+        .option-letter {
+            font-weight: bold;
+            width: 20px;
+            color: #03324a;
+        }
+
+        .correct-option {
+            color: #198754;
+            font-weight: bold;
+        }
+
+        .question-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .question-actions button {
+            border: none;
+            background: none;
+            font-size: 1.1rem;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 5px;
+            transition: all 0.2s;
+        }
+
+        .edit-btn {
+            color: #03324a;
+        }
+
+        .edit-btn:hover {
+            background-color: #e9ecef;
+        }
+
+        .delete-btn {
+            color: #dc3545;
+        }
+
+        .delete-btn:hover {
+            background-color: #f8d7da;
+        }
+
+        .save-btn {
+            background: #03324a;
+            color: #fff;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .save-btn:hover {
+            background: #024d73;
+        }
+
+        .filter-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .upload-zone {
+            border: 2px dashed #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 15px 0;
+        }
+
+        .upload-zone:hover {
+            border-color: #03324a;
+            background-color: #f8f9fa;
+        }
+
+        .upload-zone input[type="file"] {
+            display: none;
+        }
+
+        @media (max-width: 1200px) {
+            .main-content {
+                padding: 32px 10px 0 10px;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .sidebar {
+                width: 70px;
+                min-width: 70px;
+                padding: 0;
+            }
+
+            .sidebar-upper, 
+            .sidebar-lower {
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .sidebar .profile-section,
+            .sidebar .divider {
+                display: none;
+            }
+
+            .sidebar .logo img,
+            .sidebar .nav-section-title,
+            .sidebar .logout span {
+                display: none;
+            }
+
+            .sidebar .nav-link {
+                justify-content: center;
+                padding: 18px 0;
+                border-radius: 30px;
+                font-size: 1.3rem;
+            }
+
+            .main-content {
+                margin-left: 70px;
+                padding: 24px 4px 0 4px;
+            }
+            .question-bank-header {
+                width: 90%;
+                padding: 15px;
+            }
+            .question-bank-title {
+                padding: 0 20px;
+            }
+            .questions-container {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .sidebar {
+                display: none;
+            }
+            .main-content {
+                margin-left: 0;
+                padding: 10px 2px 0 2px;
+            }
+        }
